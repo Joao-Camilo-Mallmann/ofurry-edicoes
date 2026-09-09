@@ -1,8 +1,8 @@
 import React from 'react';
 import { useCurrentFrame, useVideoConfig, interpolate } from 'remotion';
-import { OFurryTheme } from '../../../src/theme/ofurry';
-import { MotionPresets, getSpringProgress, getAmbientDrift } from '../../../src/theme/motion';
-import { BespokeScene } from '../../../src/videos/types';
+import { OFurryTheme } from '../../../../../src/theme/ofurry';
+import { MotionPresets, getSpringProgress, getAmbientDrift } from '../../../../../src/theme/motion';
+import { BespokeScene } from '../../../../../src/videos/types';
 
 export const AltaDiretaComponent: React.FC<{ transparent?: boolean }> = ({ transparent = true }) => {
   const frame = useCurrentFrame();
